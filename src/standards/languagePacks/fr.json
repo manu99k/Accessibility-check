@@ -1,0 +1,275 @@
+{
+  "code": "fr",
+  "displayName": "French",
+  "badge": "FR",
+  "stopWords": [
+    "le",
+    "la",
+    "les",
+    "un",
+    "une",
+    "des",
+    "du",
+    "de",
+    "et",
+    "ou",
+    "pour",
+    "avec",
+    "dans",
+    "sur",
+    "par",
+    "votre",
+    "vos",
+    "veuillez",
+    "entrer",
+    "saisir",
+    "sélectionner",
+    "obligatoire",
+    "prénom",
+    "nom",
+    "courriel",
+    "téléphone",
+    "adresse",
+    "naissance",
+    "soumettre",
+    "formulaire",
+    "section",
+    "page",
+    "oui",
+    "non"
+  ],
+  "accentCharacters": ["é", "è", "ê", "ë", "à", "â", "ç", "ù", "û", "ü", "î", "ï", "ô", "œ", "æ", "«", "»"],
+  "genericLinkPhrases": [
+    "cliquez ici",
+    "cliquer ici",
+    "ici",
+    "en savoir plus",
+    "lire la suite",
+    "plus",
+    "lien",
+    "ce lien",
+    "détails",
+    "continuer",
+    "aller",
+    "télécharger",
+    "pdf",
+    "site web"
+  ],
+  "genericAltPhrases": [
+    "image",
+    "img",
+    "photo",
+    "photographie",
+    "graphique",
+    "figure",
+    "fig",
+    "illustration",
+    "icône",
+    "icone",
+    "logo",
+    "tableau",
+    "diagramme",
+    "sans titre",
+    "espace réservé"
+  ],
+  "vagueFieldPatterns": [
+    "^texte\\d*$",
+    "^champ\\d*$",
+    "^bouton\\d*$",
+    "^case\\s*(à\\s*cocher)?\\d*$",
+    "^radio\\d*$",
+    "^liste\\d*$",
+    "^zone\\d*$",
+    "^sans\\s*titre\\d*$",
+    "^cliquez\\s*ici$",
+    "^cliquer\\s*ici$"
+  ],
+  "bareVagueButtonNames": [
+    "soumettre",
+    "envoyer",
+    "ok",
+    "aller",
+    "bouton",
+    "cliquez ici"
+  ],
+  "meaningfulButtonKeywords": [
+    "soumettre",
+    "réinitialiser",
+    "reinitialiser",
+    "imprimer",
+    "effacer",
+    "enregistrer",
+    "suivant",
+    "précédent",
+    "precedent",
+    "continuer",
+    "annuler",
+    "valider",
+    "signer",
+    "envoyer"
+  ],
+  "requiredWords": [
+    "obligatoire",
+    "requis",
+    "requise",
+    "doit être rempli",
+    "champ requis"
+  ],
+  "yesNoOptions": [
+    "oui",
+    "non",
+    "vrai",
+    "faux"
+  ],
+  "dateFieldKeywords": [
+    "date",
+    "naissance",
+    "entrée en vigueur",
+    "expiration",
+    "échéance",
+    "date de début",
+    "date de fin"
+  ],
+  "dateFormatHints": [
+    "aaaa-mm-jj",
+    "jj/mm/aaaa",
+    "jj-mm-aaaa",
+    "aaaa/mm/jj",
+    "mm/jj/aaaa"
+  ],
+  "phoneFieldKeywords": [
+    "téléphone",
+    "telephone",
+    "tél",
+    "tel",
+    "cellulaire",
+    "mobile",
+    "télécopieur"
+  ],
+  "phoneFormatHints": [
+    "(xxx) xxx-xxxx",
+    "xxx-xxx-xxxx",
+    "xx xx xx xx xx",
+    "10 chiffres",
+    "indicatif régional",
+    "000-000-0000",
+    "###-###-####"
+  ],
+  "postalFieldKeywords": [
+    "code postal",
+    "cp"
+  ],
+  "postalFormatHints": [
+    "code postal",
+    "a1a 1a1",
+    "xxxxx",
+    "h0h 0h0",
+    "5 chiffres",
+    "6 caractères"
+  ],
+  "personalDataPurposes": [
+    {
+      "purpose": "given-name",
+      "patterns": ["pr[ée]nom"]
+    },
+    {
+      "purpose": "family-name",
+      "patterns": ["nom de famille", "patronyme"]
+    },
+    {
+      "purpose": "name",
+      "patterns": ["nom complet", "votre nom", "nom du demandeur"]
+    },
+    {
+      "purpose": "email",
+      "patterns": ["courriel", "adresse courriel", "adresse [ée]lectronique", "e-?mail"]
+    },
+    {
+      "purpose": "tel",
+      "patterns": ["t[ée]l[ée]phone", "cellulaire", "num[ée]ro de t[ée]l"]
+    },
+    {
+      "purpose": "street-address",
+      "patterns": ["adresse postale", "adresse civique", "rue", "\\badresse\\b"]
+    },
+    {
+      "purpose": "address-level2",
+      "patterns": ["\\bville\\b", "municipalit[ée]", "localit[ée]"]
+    },
+    {
+      "purpose": "address-level1",
+      "patterns": ["\\bprovince\\b", "r[ée]gion", "d[ée]partement"]
+    },
+    {
+      "purpose": "postal-code",
+      "patterns": ["code postal"]
+    },
+    {
+      "purpose": "country-name",
+      "patterns": ["\\bpays\\b"]
+    },
+    {
+      "purpose": "bday",
+      "patterns": ["date de naissance", "jour de naissance"]
+    },
+    {
+      "purpose": "organization",
+      "patterns": ["organisation", "entreprise", "soci[ée]t[ée]", "employeur"]
+    }
+  ],
+  "financialLegalPersonalKeywords": [
+    "paiement",
+    "carte de crédit",
+    "banque",
+    "bancaire",
+    "compte",
+    "impôt",
+    "revenu",
+    "salaire",
+    "signature",
+    "déclaration",
+    "juridique",
+    "légal",
+    "consentement",
+    "contrat",
+    "conditions",
+    "numéro d'assurance sociale",
+    "nas",
+    "passeport",
+    "médical",
+    "prestation",
+    "réclamation"
+  ],
+  "reviewConfirmKeywords": [
+    "réviser",
+    "reviser",
+    "confirmer",
+    "confirmation",
+    "vérifier",
+    "verifier",
+    "résumé",
+    "annuler",
+    "modifier avant"
+  ],
+  "errorKeywords": [
+    "erreur",
+    "invalide",
+    "incorrect",
+    "manquant",
+    "doit",
+    "obligatoire",
+    "veuillez saisir",
+    "format"
+  ],
+  "errorSuggestionKeywords": [
+    "veuillez saisir",
+    "veuillez entrer",
+    "utiliser le format",
+    "exemple",
+    "p. ex.",
+    "doit être",
+    "aaaa",
+    "chiffres",
+    "format valide"
+  ]
+}

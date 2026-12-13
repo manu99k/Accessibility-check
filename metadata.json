@@ -1,0 +1,6 @@
+{
+  "name": "PDF Accessibility Auditor",
+  "description": "Standards-based WCAG 2.1 Level AA, PDF/UA-1, Matterhorn Protocol 1.1, EN 301 549, and Section 508 PDF accessibility auditor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

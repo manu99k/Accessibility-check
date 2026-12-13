@@ -1,0 +1,269 @@
+{
+  "code": "en",
+  "displayName": "English",
+  "badge": "EN",
+  "stopWords": [
+    "the",
+    "and",
+    "for",
+    "that",
+    "with",
+    "this",
+    "from",
+    "your",
+    "please",
+    "enter",
+    "select",
+    "required",
+    "name",
+    "address",
+    "phone",
+    "email",
+    "date",
+    "submit",
+    "form",
+    "section",
+    "page",
+    "information",
+    "complete",
+    "optional",
+    "must",
+    "have",
+    "are",
+    "not",
+    "yes",
+    "no"
+  ],
+  "accentCharacters": [],
+  "genericLinkPhrases": [
+    "click here",
+    "here",
+    "read more",
+    "learn more",
+    "more",
+    "link",
+    "this link",
+    "details",
+    "continue",
+    "go",
+    "download",
+    "pdf",
+    "website"
+  ],
+  "genericAltPhrases": [
+    "image",
+    "img",
+    "picture",
+    "photo",
+    "photograph",
+    "graphic",
+    "figure",
+    "fig",
+    "illustration",
+    "icon",
+    "logo",
+    "chart",
+    "diagram",
+    "untitled",
+    "placeholder"
+  ],
+  "vagueFieldPatterns": [
+    "^text\\d*$",
+    "^field\\d*$",
+    "^button\\d*$",
+    "^btn\\d*$",
+    "^check\\s?box\\d*$",
+    "^checkbox\\d*$",
+    "^radio\\d*$",
+    "^dropdown\\d*$",
+    "^combo\\s?box\\d*$",
+    "^list\\s?box\\d*$",
+    "^untitled\\d*$",
+    "^click here$"
+  ],
+  "bareVagueButtonNames": [
+    "submit",
+    "send",
+    "ok",
+    "go",
+    "button",
+    "click here"
+  ],
+  "meaningfulButtonKeywords": [
+    "submit",
+    "reset",
+    "print",
+    "clear",
+    "save",
+    "next",
+    "previous",
+    "back",
+    "continue",
+    "cancel",
+    "apply",
+    "sign"
+  ],
+  "requiredWords": [
+    "required",
+    "mandatory",
+    "must be completed",
+    "must be filled"
+  ],
+  "yesNoOptions": [
+    "yes",
+    "no",
+    "true",
+    "false"
+  ],
+  "dateFieldKeywords": [
+    "date",
+    "birth",
+    "dob",
+    "effective",
+    "expiration",
+    "expiry",
+    "start date",
+    "end date"
+  ],
+  "dateFormatHints": [
+    "yyyy-mm-dd",
+    "mm/dd/yyyy",
+    "dd/mm/yyyy",
+    "mm-dd-yyyy",
+    "yyyy/mm/dd"
+  ],
+  "phoneFieldKeywords": [
+    "phone",
+    "telephone",
+    "tel",
+    "mobile",
+    "cell",
+    "fax"
+  ],
+  "phoneFormatHints": [
+    "(xxx) xxx-xxxx",
+    "xxx-xxx-xxxx",
+    "10 digits",
+    "area code",
+    "+1",
+    "000-000-0000",
+    "###-###-####"
+  ],
+  "postalFieldKeywords": [
+    "postal code",
+    "postcode",
+    "zip code",
+    "zip"
+  ],
+  "postalFormatHints": [
+    "zip",
+    "a1a 1a1",
+    "xxxxx",
+    "5 digits",
+    "9 digits",
+    "postal code"
+  ],
+  "personalDataPurposes": [
+    {
+      "purpose": "given-name",
+      "patterns": ["first\\s?name", "given\\s?name", "fname"]
+    },
+    {
+      "purpose": "family-name",
+      "patterns": ["last\\s?name", "surname", "family\\s?name", "lname"]
+    },
+    {
+      "purpose": "name",
+      "patterns": ["full\\s?name", "your\\s?name", "applicant\\s?name"]
+    },
+    {
+      "purpose": "email",
+      "patterns": ["e-?mail", "email\\s?address"]
+    },
+    {
+      "purpose": "tel",
+      "patterns": ["phone", "telephone", "mobile", "cell"]
+    },
+    {
+      "purpose": "street-address",
+      "patterns": ["street", "address\\s?line", "mailing\\s?address", "home\\s?address", "\\baddress\\b"]
+    },
+    {
+      "purpose": "address-level2",
+      "patterns": ["\\bcity\\b", "\\btown\\b", "locality"]
+    },
+    {
+      "purpose": "address-level1",
+      "patterns": ["\\bstate\\b", "\\bprovince\\b", "\\bregion\\b"]
+    },
+    {
+      "purpose": "postal-code",
+      "patterns": ["\\bzip\\b", "postal\\s?code", "postcode"]
+    },
+    {
+      "purpose": "country-name",
+      "patterns": ["\\bcountry\\b"]
+    },
+    {
+      "purpose": "bday",
+      "patterns": ["date\\s?of\\s?birth", "birth\\s?date", "\\bdob\\b"]
+    },
+    {
+      "purpose": "organization",
+      "patterns": ["organization", "company", "employer"]
+    }
+  ],
+  "financialLegalPersonalKeywords": [
+    "payment",
+    "credit card",
+    "bank",
+    "account number",
+    "routing",
+    "tax",
+    "income",
+    "salary",
+    "signature",
+    "declare",
+    "declaration",
+    "legal",
+    "consent",
+    "agreement",
+    "terms",
+    "social security",
+    "ssn",
+    "sin",
+    "passport",
+    "medical",
+    "benefits",
+    "claim"
+  ],
+  "reviewConfirmKeywords": [
+    "review",
+    "confirm",
+    "confirmation",
+    "verify",
+    "summary",
+    "undo",
+    "edit before submit"
+  ],
+  "errorKeywords": [
+    "error",
+    "invalid",
+    "incorrect",
+    "missing",
+    "must",
+    "cannot be empty",
+    "please enter",
+    "format"
+  ],
+  "errorSuggestionKeywords": [
+    "please enter",
+    "use format",
+    "example",
+    "e.g.",
+    "must be",
+    "yyyy",
+    "digits",
+    "enter a valid"
+  ]
+}
